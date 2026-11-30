@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-11-30T07:54:27.573Z",
+ "updatedAt": "2026-11-30T23:40:55.345Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -255,26 +255,26 @@
   {
    "team": "001423",
    "pos": 10,
-   "played": 6,
+   "played": 7,
    "won": 2,
-   "lost": 4,
-   "pf": 332,
-   "pa": 419,
+   "lost": 5,
+   "pf": 388,
+   "pa": 484,
    "points": 4,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "006291",
    "pos": 11,
-   "played": 6,
-   "won": 1,
+   "played": 7,
+   "won": 2,
    "lost": 5,
-   "pf": 343,
-   "pa": 382,
-   "points": 2,
+   "pf": 408,
+   "pa": 438,
+   "points": 4,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "051572",
@@ -7265,9 +7265,9 @@
    "time": "21:30",
    "home": "001423",
    "away": "006291",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 56,
+   "awayPts": 65,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra 'G.Ferraris'",
@@ -7279,7 +7279,8 @@
     "Alessandro Di Lello",
     "Giovanni Andrea Molinaro"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/7"
   },
   {
    "id": "1160",
@@ -9194,6 +9195,7 @@
   }
  ],
  "warnings": [
+  "Gara 1151: somma punti tabellino 59-48 ≠ risultato 59-50",
   "Nome ambiguo in Pietralacroce 73 Ancona: \"Ansevini\" e \"Ansevini L.\", \"Ansevini D.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",
   "Nome ambiguo in Adriatico Ancona: \"Carboni\" e \"Carboni F.\", \"Carboni T.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",
   "Nome ambiguo in Gladiatores Matelica: \"Porcarelli\" e \"Porcarelli D.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",
