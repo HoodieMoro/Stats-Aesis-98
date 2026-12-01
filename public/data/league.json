@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-11-30T23:40:55.345Z",
+ "updatedAt": "2026-12-01T08:45:06.930Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -154,23 +154,11 @@
    "pa": 398,
    "points": 14,
    "penalty": 0,
-   "provisional": 1
-  },
-  {
-   "team": "055995",
-   "pos": 2,
-   "played": 7,
-   "won": 5,
-   "lost": 2,
-   "pf": 508,
-   "pa": 415,
-   "points": 10,
-   "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "056402",
-   "pos": 3,
+   "pos": 2,
    "played": 6,
    "won": 5,
    "lost": 1,
@@ -178,7 +166,19 @@
    "pa": 317,
    "points": 10,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
+  },
+  {
+   "team": "055995",
+   "pos": 3,
+   "played": 7,
+   "won": 5,
+   "lost": 2,
+   "pf": 508,
+   "pa": 415,
+   "points": 10,
+   "penalty": 0,
+   "provisional": 0
   },
   {
    "team": "000568",
@@ -190,11 +190,23 @@
    "pa": 366,
    "points": 8,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
+  },
+  {
+   "team": "001433",
+   "pos": 5,
+   "played": 7,
+   "won": 4,
+   "lost": 3,
+   "pf": 400,
+   "pa": 380,
+   "points": 8,
+   "penalty": 0,
+   "provisional": 0
   },
   {
    "team": "052284",
-   "pos": 5,
+   "pos": 6,
    "played": 7,
    "won": 4,
    "lost": 3,
@@ -203,18 +215,6 @@
    "points": 8,
    "penalty": 0,
    "provisional": 0
-  },
-  {
-   "team": "001433",
-   "pos": 6,
-   "played": 7,
-   "won": 4,
-   "lost": 3,
-   "pf": 400,
-   "pa": 380,
-   "points": 8,
-   "penalty": 0,
-   "provisional": 1
   },
   {
    "team": "030272",
@@ -238,7 +238,7 @@
    "pa": 458,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "054458",
@@ -250,7 +250,7 @@
    "pa": 458,
    "points": 4,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "001423",
@@ -286,74 +286,74 @@
    "pa": 553,
    "points": 0,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   }
  ],
  "standingsOfficial": [
   {
    "team": "000334",
    "pos": 1,
-   "played": 6,
-   "won": 6,
+   "played": 7,
+   "won": 7,
    "lost": 0,
-   "pf": 473,
-   "pa": 339,
-   "points": 12,
-   "penalty": 0
-  },
-  {
-   "team": "055995",
-   "pos": 2,
-   "played": 6,
-   "won": 4,
-   "lost": 2,
-   "pf": 415,
-   "pa": 384,
-   "points": 8,
-   "penalty": 0
-  },
-  {
-   "team": "000568",
-   "pos": 3,
-   "played": 6,
-   "won": 4,
-   "lost": 2,
-   "pf": 371,
-   "pa": 308,
-   "points": 8,
+   "pf": 545,
+   "pa": 398,
+   "points": 14,
    "penalty": 0
   },
   {
    "team": "056402",
-   "pos": 4,
-   "played": 5,
-   "won": 4,
+   "pos": 2,
+   "played": 6,
+   "won": 5,
    "lost": 1,
-   "pf": 332,
-   "pa": 277,
+   "pf": 390,
+   "pa": 317,
+   "points": 10,
+   "penalty": 0
+  },
+  {
+   "team": "055995",
+   "pos": 3,
+   "played": 7,
+   "won": 5,
+   "lost": 2,
+   "pf": 508,
+   "pa": 415,
+   "points": 10,
+   "penalty": 0
+  },
+  {
+   "team": "000568",
+   "pos": 4,
+   "played": 7,
+   "won": 4,
+   "lost": 3,
+   "pf": 411,
+   "pa": 366,
+   "points": 8,
+   "penalty": 0
+  },
+  {
+   "team": "001433",
+   "pos": 5,
+   "played": 7,
+   "won": 4,
+   "lost": 3,
+   "pf": 400,
+   "pa": 380,
    "points": 8,
    "penalty": 0
   },
   {
    "team": "052284",
-   "pos": 5,
+   "pos": 6,
    "played": 7,
    "won": 4,
    "lost": 3,
    "pf": 457,
    "pa": 473,
    "points": 8,
-   "penalty": 0
-  },
-  {
-   "team": "001433",
-   "pos": 6,
-   "played": 6,
-   "won": 3,
-   "lost": 3,
-   "pf": 341,
-   "pa": 330,
-   "points": 6,
    "penalty": 0
   },
   {
@@ -370,22 +370,22 @@
   {
    "team": "042467",
    "pos": 8,
-   "played": 6,
+   "played": 7,
    "won": 3,
-   "lost": 3,
-   "pf": 376,
-   "pa": 399,
+   "lost": 4,
+   "pf": 426,
+   "pa": 458,
    "points": 6,
    "penalty": 0
   },
   {
    "team": "054458",
    "pos": 9,
-   "played": 6,
+   "played": 7,
    "won": 2,
-   "lost": 4,
-   "pf": 383,
-   "pa": 386,
+   "lost": 5,
+   "pf": 442,
+   "pa": 458,
    "points": 4,
    "penalty": 0
   },
@@ -414,11 +414,11 @@
   {
    "team": "051572",
    "pos": 12,
-   "played": 6,
+   "played": 7,
    "won": 0,
-   "lost": 6,
-   "pf": 321,
-   "pa": 460,
+   "lost": 7,
+   "pf": 352,
+   "pa": 553,
    "points": 0,
    "penalty": 0
   }
@@ -6596,7 +6596,7 @@
    "homePts": 59,
    "awayPts": 72,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Pallone Geodetico",
     "address": "P.zza Bellini",
@@ -6769,7 +6769,7 @@
    "homePts": 59,
    "awayPts": 50,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra Scuole Elementari",
     "address": "Via Rossini 137",
@@ -6932,7 +6932,7 @@
    "homePts": 93,
    "awayPts": 31,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palasport Matelica",
     "address": "Borgo Nazario Sauro",
@@ -7100,7 +7100,7 @@
    "homePts": 58,
    "awayPts": 40,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palascherma",
     "address": "Via Monte Pelago 10",
@@ -7280,7 +7280,155 @@
     "Giovanni Andrea Molinaro"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/7"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/7",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/falconara-basket-pietralacroce-73-ancona-7-andata-divisione-regionale-2-girone-b/41837",
+    "quarters": [
+     [
+      17,
+      16
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      16,
+      21
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    "home": [
+     {
+      "name": "Giampieri T.",
+      "pts": 15,
+      "played": true
+     },
+     {
+      "name": "Cardinali G.",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Cardinali M.",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Latini",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Ogiemwonyi",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Spaccesi",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Dottori",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "D'Archivio",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Gramazio",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Martino",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Giampieri L.",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Moretti",
+      "pts": 15,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Giannandrea",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Petrolini",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Giuliodori",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Granato",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Corvaro",
+      "pts": 17,
+      "played": true
+     },
+     {
+      "name": "Ratti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Marcellini",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Bellesi",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Cianetti",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Ciattaglia",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Ansevini D.",
+      "pts": 16,
+      "played": true
+     },
+     {
+      "name": "Ansevini L.",
+      "pts": 6,
+      "played": true
+     }
+    ],
+    "homeCoach": null,
+    "awayCoach": "Luconi",
+    "check": "ok"
+   }
   },
   {
    "id": "1160",

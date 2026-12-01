@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Falconara Basket",
+  "players": [
+   {
+    "name": "Giampieri T.",
+    "pts": 15,
+    "played": true
+   },
+   {
+    "name": "Cardinali G.",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Cardinali M.",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Latini",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Ogiemwonyi",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Spaccesi",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Dottori",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "D'Archivio",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Gramazio",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Martino",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Giampieri L.",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Moretti",
+    "pts": 15,
+    "played": true
+   }
+  ],
+  "coach": null
+ },
+ "away": {
+  "label": "P73 Ancona",
+  "players": [
+   {
+    "name": "Giannandrea",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Petrolini",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Giuliodori",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Granato",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Corvaro",
+    "pts": 17,
+    "played": true
+   },
+   {
+    "name": "Ratti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Marcellini",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Bellesi",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Cianetti",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Ciattaglia",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ansevini D.",
+    "pts": 16,
+    "played": true
+   },
+   {
+    "name": "Ansevini L.",
+    "pts": 6,
+    "played": true
+   }
+  ],
+  "coach": "Luconi"
+ },
+ "quarters": [
+  [
+   17,
+   16
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   16,
+   21
+  ],
+  [
+   9,
+   12
+  ]
+ ]
+}
