@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-02T00:20:26.014Z",
+ "updatedAt": "2026-12-02T08:46:43.970Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -241,8 +241,20 @@
    "provisional": 0
   },
   {
-   "team": "054458",
+   "team": "006291",
    "pos": 9,
+   "played": 7,
+   "won": 2,
+   "lost": 5,
+   "pf": 408,
+   "pa": 438,
+   "points": 4,
+   "penalty": 0,
+   "provisional": 0
+  },
+  {
+   "team": "054458",
+   "pos": 10,
    "played": 7,
    "won": 2,
    "lost": 5,
@@ -254,7 +266,7 @@
   },
   {
    "team": "001423",
-   "pos": 10,
+   "pos": 11,
    "played": 7,
    "won": 2,
    "lost": 5,
@@ -262,19 +274,7 @@
    "pa": 484,
    "points": 4,
    "penalty": 0,
-   "provisional": 1
-  },
-  {
-   "team": "006291",
-   "pos": 11,
-   "played": 7,
-   "won": 2,
-   "lost": 5,
-   "pf": 408,
-   "pa": 438,
-   "points": 4,
-   "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "051572",
@@ -379,8 +379,19 @@
    "penalty": 0
   },
   {
-   "team": "054458",
+   "team": "006291",
    "pos": 9,
+   "played": 7,
+   "won": 2,
+   "lost": 5,
+   "pf": 408,
+   "pa": 438,
+   "points": 4,
+   "penalty": 0
+  },
+  {
+   "team": "054458",
+   "pos": 10,
    "played": 7,
    "won": 2,
    "lost": 5,
@@ -391,24 +402,13 @@
   },
   {
    "team": "001423",
-   "pos": 10,
-   "played": 6,
-   "won": 2,
-   "lost": 4,
-   "pf": 332,
-   "pa": 419,
-   "points": 4,
-   "penalty": 0
-  },
-  {
-   "team": "006291",
    "pos": 11,
-   "played": 6,
-   "won": 1,
+   "played": 7,
+   "won": 2,
    "lost": 5,
-   "pf": 343,
-   "pa": 382,
-   "points": 2,
+   "pf": 388,
+   "pa": 484,
+   "points": 4,
    "penalty": 0
   },
   {
@@ -7268,7 +7268,7 @@
    "homePts": 56,
    "awayPts": 65,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra 'G.Ferraris'",
     "address": "Via Speri",
@@ -7575,27 +7575,6 @@
    "source": "fip-api"
   },
   {
-   "id": "1166",
-   "round": 9,
-   "leg": 1,
-   "date": "2026-12-11",
-   "time": "20:30",
-   "home": "054458",
-   "away": "006291",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
-   "status": "calendario",
-   "venue": {
-    "name": "Pallone Geodetico",
-    "address": "P.zza Bellini",
-    "city": "Osimo",
-    "province": "AN"
-   },
-   "referees": [],
-   "source": "fip-api"
-  },
-  {
    "id": "1168",
    "round": 9,
    "leg": 1,
@@ -7606,14 +7585,41 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra MICS",
     "address": "via Venezia - Moie",
     "city": "Maiolati Spontini",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Giovanni Andrea Molinaro",
+    "Riccardo Gaoni"
+   ],
+   "source": "fip-api"
+  },
+  {
+   "id": "1166",
+   "round": 9,
+   "leg": 1,
+   "date": "2026-12-11",
+   "time": "20:45",
+   "home": "054458",
+   "away": "006291",
+   "homePts": null,
+   "awayPts": null,
+   "played": false,
+   "status": "designata",
+   "venue": {
+    "name": "Pallone Geodetico",
+    "address": "P.zza Bellini",
+    "city": "Osimo",
+    "province": "AN"
+   },
+   "referees": [
+    "Daniele Guercio",
+    "Riccardo Galassi"
+   ],
    "source": "fip-api"
   },
   {
@@ -7750,7 +7756,7 @@
    "round": 10,
    "leg": 1,
    "date": "2026-12-18",
-   "time": "20:30",
+   "time": "20:45",
    "home": "054458",
    "away": "001423",
    "homePts": null,
