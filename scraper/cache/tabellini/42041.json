@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Montevalle Academy",
+  "players": [
+   {
+    "name": "Mosca",
+    "pts": 11,
+    "played": true
+   },
+   {
+    "name": "Ferri",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Gigli",
+    "pts": 20,
+    "played": true
+   },
+   {
+    "name": "Carbonaro",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Burzacchini",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Di Campli",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Carbonari",
+    "pts": 17,
+    "played": true
+   },
+   {
+    "name": "Vallesi",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Catani",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Epstein",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Piangerelli",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Pignatiello",
+    "pts": null,
+    "played": false
+   }
+  ],
+  "coach": null
+ },
+ "away": {
+  "label": "Adriatico Ancona",
+  "players": [
+   {
+    "name": "Monaco",
+    "pts": 11,
+    "played": true
+   },
+   {
+    "name": "Lambiase",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Ferretti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Tamburini",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Bedetti",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Ciarrocchi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Cecconi",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Gasparrini F.",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Di Felice",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Osimani",
+    "pts": 17,
+    "played": true
+   },
+   {
+    "name": "Buontempi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Naspi",
+    "pts": 14,
+    "played": true
+   }
+  ],
+  "coach": "Gasparrini M"
+ },
+ "quarters": [
+  [
+   10,
+   18
+  ],
+  [
+   19,
+   15
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   24,
+   23
+  ]
+ ]
+}

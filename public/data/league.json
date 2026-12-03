@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-03T00:40:45.023Z",
+ "updatedAt": "2026-12-03T08:53:46.321Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -7453,7 +7453,156 @@
     "Niccolo' Flocco",
     "Giovanni Cegna"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/montevalle-academy-adriatico-ancona-8-andata-divisione-regionale-2-girone-b/42041",
+    "quarters": [
+     [
+      10,
+      18
+     ],
+     [
+      19,
+      15
+     ],
+     [
+      15,
+      16
+     ],
+     [
+      24,
+      23
+     ]
+    ],
+    "home": [
+     {
+      "name": "Mosca",
+      "pts": 11,
+      "played": true
+     },
+     {
+      "name": "Ferri",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Gigli",
+      "pts": 20,
+      "played": true
+     },
+     {
+      "name": "Carbonaro",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Burzacchini",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Di Campli",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Carbonari",
+      "pts": 17,
+      "played": true
+     },
+     {
+      "name": "Vallesi",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Catani",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Epstein",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Piangerelli",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Pignatiello",
+      "pts": null,
+      "played": false
+     }
+    ],
+    "away": [
+     {
+      "name": "Monaco",
+      "pts": 11,
+      "played": true
+     },
+     {
+      "name": "Lambiase",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Ferretti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Tamburini",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Bedetti",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Ciarrocchi",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Cecconi",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Gasparrini F.",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Di Felice",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Osimani",
+      "pts": 17,
+      "played": true
+     },
+     {
+      "name": "Buontempi",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Naspi",
+      "pts": 14,
+      "played": true
+     }
+    ],
+    "homeCoach": null,
+    "awayCoach": "Gasparrini M",
+    "check": "ok"
+   }
   },
   {
    "id": "1157",
@@ -7477,7 +7626,8 @@
     "Matteo Paglialunga",
     "Italo Adinolfi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1159",
@@ -7501,7 +7651,8 @@
     "Asia Mancini",
     "Giovanni Cegna"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1158",
@@ -7525,7 +7676,8 @@
     "Gianluigi Bianconi",
     "Livio Carucci"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1161",
@@ -7549,7 +7701,8 @@
     "Giovanni Andrea Molinaro",
     "Marco Angeloni"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1162",
@@ -7573,7 +7726,8 @@
     "Alessandro Di Lello",
     "Daniele Bruschi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1168",
@@ -7700,14 +7854,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Pal.dello Sport PALASIGE Alessio Pergolesi",
     "address": "Via Circonvallazione",
     "city": "Polverigi",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Tommaso Caporalini",
+    "Riccardo Galassi"
+   ],
    "source": "fip-api"
   },
   {
@@ -7826,14 +7983,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra G. Falcone",
     "address": "Via Flavia",
     "city": "Ancona",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Tommaso Caporalini",
+    "Alessandro Di Lello"
+   ],
    "source": "fip-api"
   },
   {
