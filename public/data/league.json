@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-03T08:53:46.321Z",
+ "updatedAt": "2026-12-04T00:28:50.059Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -7454,7 +7454,6 @@
     "Giovanni Cegna"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/montevalle-academy-adriatico-ancona-8-andata-divisione-regionale-2-girone-b/42041",
     "quarters": [
@@ -7602,7 +7601,8 @@
     "homeCoach": null,
     "awayCoach": "Gasparrini M",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
   },
   {
    "id": "1157",
@@ -7626,8 +7626,7 @@
     "Matteo Paglialunga",
     "Italo Adinolfi"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
+   "source": "fip-api"
   },
   {
    "id": "1159",
@@ -7651,8 +7650,7 @@
     "Asia Mancini",
     "Giovanni Cegna"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
+   "source": "fip-api"
   },
   {
    "id": "1158",
@@ -7676,8 +7674,7 @@
     "Gianluigi Bianconi",
     "Livio Carucci"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
+   "source": "fip-api"
   },
   {
    "id": "1161",
@@ -7701,8 +7698,7 @@
     "Giovanni Andrea Molinaro",
     "Marco Angeloni"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
+   "source": "fip-api"
   },
   {
    "id": "1162",
@@ -7726,8 +7722,7 @@
     "Alessandro Di Lello",
     "Daniele Bruschi"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8"
+   "source": "fip-api"
   },
   {
    "id": "1168",
