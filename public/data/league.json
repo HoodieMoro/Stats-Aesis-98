@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-04T00:30:12.638Z",
+ "updatedAt": "2026-12-04T07:43:41.977Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -154,7 +154,7 @@
    "pa": 466,
    "points": 16,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "056402",
@@ -166,7 +166,7 @@
    "pa": 388,
    "points": 12,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "055995",
@@ -190,7 +190,7 @@
    "pa": 438,
    "points": 8,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "001433",
@@ -226,7 +226,7 @@
    "pa": 453,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "042467",
@@ -293,23 +293,23 @@
   {
    "team": "000334",
    "pos": 1,
-   "played": 7,
-   "won": 7,
+   "played": 8,
+   "won": 8,
    "lost": 0,
-   "pf": 545,
-   "pa": 398,
-   "points": 14,
+   "pf": 617,
+   "pa": 466,
+   "points": 16,
    "penalty": 0
   },
   {
    "team": "056402",
    "pos": 2,
-   "played": 6,
-   "won": 5,
+   "played": 7,
+   "won": 6,
    "lost": 1,
-   "pf": 390,
-   "pa": 317,
-   "points": 10,
+   "pf": 478,
+   "pa": 388,
+   "points": 12,
    "penalty": 0
   },
   {
@@ -326,11 +326,11 @@
   {
    "team": "000568",
    "pos": 4,
-   "played": 7,
+   "played": 8,
    "won": 4,
-   "lost": 3,
-   "pf": 411,
-   "pa": 366,
+   "lost": 4,
+   "pf": 479,
+   "pa": 438,
    "points": 8,
    "penalty": 0
   },
@@ -359,11 +359,11 @@
   {
    "team": "030272",
    "pos": 7,
-   "played": 6,
+   "played": 7,
    "won": 3,
-   "lost": 3,
-   "pf": 378,
-   "pa": 365,
+   "lost": 4,
+   "pf": 449,
+   "pa": 453,
    "points": 6,
    "penalty": 0
   },
@@ -6399,7 +6399,7 @@
    "homePts": 88,
    "awayPts": 71,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra G. Falcone",
     "address": "Via Flavia",
@@ -6411,7 +6411,145 @@
     "Daniele Bruschi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/6"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/6",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/conero-razorbacks-pb-1992-polverigi-camerata-basket-blu-6-andata-divisione-regionale-2-girone-b/41635",
+    "quarters": [
+     [
+      26,
+      13
+     ],
+     [
+      23,
+      20
+     ],
+     [
+      24,
+      21
+     ],
+     [
+      15,
+      17
+     ]
+    ],
+    "home": [
+     {
+      "name": "Esposito",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Conte",
+      "pts": 13,
+      "played": true
+     },
+     {
+      "name": "Campanella",
+      "pts": 13,
+      "played": true
+     },
+     {
+      "name": "Bartocci",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Trovamala",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Giacchetti",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Ponzella",
+      "pts": 16,
+      "played": true
+     },
+     {
+      "name": "Filippetti",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Gnoffo",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Franchini",
+      "pts": 14,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Farinelli",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Curina",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Catena",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Mazzoni",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Sbaffo",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Frittella",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Balzani",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Rossi",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Salemi",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Baldini",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Papaveri",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Messina",
+      "pts": 4,
+      "played": true
+     }
+    ],
+    "homeCoach": "Cingolani",
+    "awayCoach": "Bonventi",
+    "check": "ok"
+   }
   },
   {
    "id": "1153",
@@ -7442,7 +7580,7 @@
    "homePts": 68,
    "awayPts": 72,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "PalaMenotti",
     "address": "Viale Delle Querce",
@@ -7696,7 +7834,7 @@
    },
    "referees": [
     "Giovanni Andrea Molinaro",
-    "Marco Angeloni"
+    "Riccardo Galassi"
    ],
    "source": "fip-api"
   },
@@ -7807,14 +7945,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra Pietralacroce",
     "address": "Via F.lli Zuccari",
     "city": "Ancona",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Alessandro Di Lello",
+    "Lorenzo Cotellessa"
+   ],
    "source": "fip-api"
   },
   {
