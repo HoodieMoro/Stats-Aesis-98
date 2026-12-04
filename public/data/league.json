@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-04T07:43:41.977Z",
+ "updatedAt": "2026-12-04T23:40:29.040Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -159,30 +159,42 @@
   {
    "team": "056402",
    "pos": 2,
-   "played": 7,
-   "won": 6,
+   "played": 8,
+   "won": 7,
    "lost": 1,
-   "pf": 478,
-   "pa": 388,
-   "points": 12,
+   "pf": 567,
+   "pa": 452,
+   "points": 14,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "055995",
    "pos": 3,
-   "played": 7,
-   "won": 5,
+   "played": 8,
+   "won": 6,
    "lost": 2,
-   "pf": 508,
-   "pa": 415,
+   "pf": 578,
+   "pa": 472,
+   "points": 12,
+   "penalty": 0,
+   "provisional": 1
+  },
+  {
+   "team": "052284",
+   "pos": 4,
+   "played": 8,
+   "won": 5,
+   "lost": 3,
+   "pf": 550,
+   "pa": 536,
    "points": 10,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "000568",
-   "pos": 4,
+   "pos": 5,
    "played": 8,
    "won": 4,
    "lost": 4,
@@ -194,99 +206,87 @@
   },
   {
    "team": "001433",
-   "pos": 5,
-   "played": 7,
-   "won": 4,
-   "lost": 3,
-   "pf": 400,
-   "pa": 380,
-   "points": 8,
-   "penalty": 0,
-   "provisional": 0
-  },
-  {
-   "team": "052284",
    "pos": 6,
-   "played": 7,
+   "played": 8,
    "won": 4,
-   "lost": 3,
-   "pf": 457,
-   "pa": 473,
+   "lost": 4,
+   "pf": 453,
+   "pa": 439,
    "points": 8,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "030272",
    "pos": 7,
-   "played": 7,
+   "played": 8,
    "won": 3,
-   "lost": 4,
-   "pf": 449,
-   "pa": 453,
+   "lost": 5,
+   "pf": 506,
+   "pa": 523,
    "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "042467",
    "pos": 8,
-   "played": 7,
+   "played": 8,
    "won": 3,
-   "lost": 4,
-   "pf": 426,
-   "pa": 458,
+   "lost": 5,
+   "pf": 480,
+   "pa": 514,
    "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "006291",
    "pos": 9,
-   "played": 7,
-   "won": 2,
+   "played": 8,
+   "won": 3,
    "lost": 5,
-   "pf": 408,
-   "pa": 438,
-   "points": 4,
+   "pf": 467,
+   "pa": 491,
+   "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "054458",
    "pos": 10,
-   "played": 7,
-   "won": 2,
+   "played": 8,
+   "won": 3,
    "lost": 5,
-   "pf": 442,
-   "pa": 458,
-   "points": 4,
+   "pf": 498,
+   "pa": 512,
+   "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "001423",
    "pos": 11,
-   "played": 7,
+   "played": 8,
    "won": 2,
-   "lost": 5,
-   "pf": 388,
-   "pa": 484,
+   "lost": 6,
+   "pf": 451,
+   "pa": 577,
    "points": 4,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "051572",
    "pos": 12,
-   "played": 7,
+   "played": 8,
    "won": 0,
-   "lost": 7,
-   "pf": 352,
-   "pa": 553,
+   "lost": 8,
+   "pf": 416,
+   "pa": 642,
    "points": 0,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   }
  ],
  "standingsOfficial": [
@@ -6411,7 +6411,6 @@
     "Daniele Bruschi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/6",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/conero-razorbacks-pb-1992-polverigi-camerata-basket-blu-6-andata-divisione-regionale-2-girone-b/41635",
     "quarters": [
@@ -6549,7 +6548,8 @@
     "homeCoach": "Cingolani",
     "awayCoach": "Bonventi",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/6"
   },
   {
    "id": "1153",
@@ -7750,9 +7750,9 @@
    "time": "20:30",
    "home": "051572",
    "away": "056402",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 64,
+   "awayPts": 89,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "PALESTRA MAZZINI",
@@ -7764,7 +7764,131 @@
     "Matteo Paglialunga",
     "Italo Adinolfi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/basket-school-fabriano-conero-razorbacks-8-andata-divisione-regionale-2-girone-b/42042",
+    "quarters": [
+     [
+      9,
+      25
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      17,
+      18
+     ],
+     [
+      20,
+      25
+     ]
+    ],
+    "home": [
+     {
+      "name": "Palazzi",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Cesarini",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Tammaro",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Pierotti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Mosciatti",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Pierelli",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Patrociello",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Paoletti",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Stefanelli",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Onesta J.",
+      "pts": 23,
+      "played": true
+     },
+     {
+      "name": "Caporali",
+      "pts": 5,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Esposito",
+      "pts": 19,
+      "played": true
+     },
+     {
+      "name": "Conte",
+      "pts": 17,
+      "played": true
+     },
+     {
+      "name": "Campanella",
+      "pts": 18,
+      "played": true
+     },
+     {
+      "name": "Miccini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Franchini",
+      "pts": 15,
+      "played": true
+     },
+     {
+      "name": "Giacchetti",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Ponzella",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Filippetti",
+      "pts": 4,
+      "played": true
+     }
+    ],
+    "homeCoach": "Petrucci",
+    "awayCoach": "Cingolani",
+    "check": "ok"
+   }
   },
   {
    "id": "1159",
@@ -7774,9 +7898,9 @@
    "time": "20:30",
    "home": "052284",
    "away": "001423",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 93,
+   "awayPts": 63,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra MICS",
@@ -7788,7 +7912,156 @@
     "Asia Mancini",
     "Giovanni Cegna"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/unione-basket-2010-jesi-falconara-basket-8-andata-divisione-regionale-2-girone-b/42044",
+    "quarters": [
+     [
+      30,
+      12
+     ],
+     [
+      24,
+      17
+     ],
+     [
+      23,
+      11
+     ],
+     [
+      16,
+      23
+     ]
+    ],
+    "home": [
+     {
+      "name": "Greganti",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Santoni",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Duca",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Marchini",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Feo",
+      "pts": 16,
+      "played": true
+     },
+     {
+      "name": "Pergolesi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Pieralisi",
+      "pts": 13,
+      "played": true
+     },
+     {
+      "name": "Cioccolanti",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Sbarbati",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Pergolini",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Palumbo",
+      "pts": 21,
+      "played": true
+     },
+     {
+      "name": "Costarelli",
+      "pts": 0,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Gambelli",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Giampieri T.",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Cardinali G.",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Cardinali M.",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Ciaffi",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Ogiemwonyi",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Spaccesi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Dottori",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "D'Archivio",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Moretti",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Martino",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Giampieri L.",
+      "pts": 12,
+      "played": true
+     }
+    ],
+    "homeCoach": "Pepa",
+    "awayCoach": null,
+    "check": "ok"
+   }
   },
   {
    "id": "1158",
@@ -7798,9 +8071,9 @@
    "time": "21:15",
    "home": "055995",
    "away": "030272",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 70,
+   "awayPts": 57,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palasport Matelica",
@@ -7812,7 +8085,136 @@
     "Gianluigi Bianconi",
     "Livio Carucci"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/gladiatores-matelica-pb-1992-polverigi-camerata-basket-blu-8-andata-divisione-regionale-2-girone-b/42043",
+    "quarters": [
+     [
+      17,
+      11
+     ],
+     [
+      17,
+      15
+     ],
+     [
+      15,
+      16
+     ],
+     [
+      21,
+      15
+     ]
+    ],
+    "home": [
+     {
+      "name": "Porcarelli D.",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Boni",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Brugnola",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Mori",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Offor",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Cingolani",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Sacco",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Picchietti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Fenucci",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Orsini",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Nyamekye",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Gentilucci",
+      "pts": 25,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Farinelli",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Curina",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Mazzoni",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Frittella",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Balzani",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Rossi",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Scoccianti",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Baldini",
+      "pts": 13,
+      "played": true
+     }
+    ],
+    "homeCoach": "Porcarelli R",
+    "awayCoach": "Bonventi",
+    "check": "ok"
+   }
   },
   {
    "id": "1161",
@@ -7822,9 +8224,9 @@
    "time": "21:30",
    "home": "042467",
    "away": "054458",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 54,
+   "awayPts": 56,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra \"P.Novelli\"",
@@ -7836,7 +8238,156 @@
     "Giovanni Andrea Molinaro",
     "Riccardo Galassi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/aesis-98-jesi-project-basket-osimo-8-andata-divisione-regionale-2-girone-b/42045",
+    "quarters": [
+     [
+      14,
+      12
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      20,
+      16
+     ],
+     [
+      6,
+      16
+     ]
+    ],
+    "home": [
+     {
+      "name": "Sami Slama",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Lardinelli",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Ogiemwonyi",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Cardinali",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Ceccarelli",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Sebastianelli",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Agusti",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Moretti",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Brutti",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Nemchenko",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Stronati",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Mazzufferi",
+      "pts": 6,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Biordi",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Vescovo",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Tortù",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Santilli",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Martella",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Strappato",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Carletti D.",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Gradara",
+      "pts": 13,
+      "played": true
+     },
+     {
+      "name": "Angelucci",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Nardini",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Casagrande",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Pettinari",
+      "pts": 5,
+      "played": true
+     }
+    ],
+    "homeCoach": "Mosca M",
+    "awayCoach": "Mosca A",
+    "check": "ok"
+   }
   },
   {
    "id": "1162",
@@ -7846,9 +8397,9 @@
    "time": "21:30",
    "home": "006291",
    "away": "001433",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 59,
+   "awayPts": 53,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra G. Falcone",
@@ -7860,7 +8411,151 @@
     "Alessandro Di Lello",
     "Daniele Bruschi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/8",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/pietralacroce-73-ancona-vis-castelfidardo-8-andata-divisione-regionale-2-girone-b/42046",
+    "quarters": [
+     [
+      20,
+      17
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      15,
+      17
+     ]
+    ],
+    "home": [
+     {
+      "name": "Papini",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Agostinelli",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Giannandrea",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Giuliodori",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Granato",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Corvaro",
+      "pts": 16,
+      "played": true
+     },
+     {
+      "name": "Marcellini",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Osimani",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Bellesi",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Ciattaglia",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Petrolini",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Ansevini D.",
+      "pts": 7,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Giantomasi",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Attili",
+      "pts": 27,
+      "played": true
+     },
+     {
+      "name": "Monaci",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Marrazzo",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Venturini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Schiavoni",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Virgini",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Francioni",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Borsella",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Di Palma",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Massaccesi",
+      "pts": 6,
+      "played": true
+     }
+    ],
+    "homeCoach": "Luconi",
+    "awayCoach": "Magrini",
+    "check": "mismatch"
+   }
   },
   {
    "id": "1168",
@@ -9646,7 +10341,7 @@
   }
  ],
  "warnings": [
-  "Gara 1146: somma punti tabellino 67-60 ≠ risultato 72-60",
+  "Gara 1162: somma punti tabellino 59-54 ≠ risultato 59-53",
   "Nome ambiguo in Pietralacroce 73 Ancona: \"Ansevini\" e \"Ansevini L.\", \"Ansevini D.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",
   "Nome ambiguo in Adriatico Ancona: \"Carboni\" e \"Carboni F.\", \"Carboni T.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",
   "Nome ambiguo in Gladiatores Matelica: \"Porcarelli\" e \"Porcarelli D.\" — se sono la stessa persona aggiungi un alias in config.playerAliases",

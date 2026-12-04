@@ -1,0 +1,147 @@
+{
+ "home": {
+  "label": "P73 Ancona",
+  "players": [
+   {
+    "name": "Papini",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Agostinelli",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Giannandrea",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Giuliodori",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Granato",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Corvaro",
+    "pts": 16,
+    "played": true
+   },
+   {
+    "name": "Marcellini",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Osimani",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Bellesi",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Ciattaglia",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Petrolini",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Ansevini D.",
+    "pts": 7,
+    "played": true
+   }
+  ],
+  "coach": "Luconi"
+ },
+ "away": {
+  "label": "Vis Castelfidardo",
+  "players": [
+   {
+    "name": "Giantomasi",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Attili",
+    "pts": 27,
+    "played": true
+   },
+   {
+    "name": "Monaci",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Marrazzo",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Venturini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Schiavoni",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Virgini",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Francioni",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Borsella",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Di Palma",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Massaccesi",
+    "pts": 6,
+    "played": true
+   }
+  ],
+  "coach": "Magrini"
+ },
+ "quarters": [
+  [
+   20,
+   17
+  ],
+  [
+   14,
+   12
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   15,
+   17
+  ]
+ ]
+}

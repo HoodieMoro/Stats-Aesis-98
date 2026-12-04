@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Unione Basket 2010",
+  "players": [
+   {
+    "name": "Greganti",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Santoni",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Duca",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Marchini",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Feo",
+    "pts": 16,
+    "played": true
+   },
+   {
+    "name": "Pergolesi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Pieralisi",
+    "pts": 13,
+    "played": true
+   },
+   {
+    "name": "Cioccolanti",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Sbarbati",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Pergolini",
+    "pts": 12,
+    "played": true
+   },
+   {
+    "name": "Palumbo",
+    "pts": 21,
+    "played": true
+   },
+   {
+    "name": "Costarelli",
+    "pts": 0,
+    "played": true
+   }
+  ],
+  "coach": "Pepa"
+ },
+ "away": {
+  "label": "Falconara Basket",
+  "players": [
+   {
+    "name": "Gambelli",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Giampieri T.",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Cardinali G.",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Cardinali M.",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Ciaffi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ogiemwonyi",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Spaccesi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Dottori",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "D'Archivio",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Moretti",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Martino",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Giampieri L.",
+    "pts": 12,
+    "played": true
+   }
+  ],
+  "coach": null
+ },
+ "quarters": [
+  [
+   30,
+   12
+  ],
+  [
+   24,
+   17
+  ],
+  [
+   23,
+   11
+  ],
+  [
+   16,
+   23
+  ]
+ ]
+}

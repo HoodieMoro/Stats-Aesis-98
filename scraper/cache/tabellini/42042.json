@@ -1,0 +1,127 @@
+{
+ "home": {
+  "label": "Basket School Fabriano",
+  "players": [
+   {
+    "name": "Palazzi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Cesarini",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Tammaro",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Pierotti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Mosciatti",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Pierelli",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Patrociello",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Paoletti",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Stefanelli",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Onesta J.",
+    "pts": 23,
+    "played": true
+   },
+   {
+    "name": "Caporali",
+    "pts": 5,
+    "played": true
+   }
+  ],
+  "coach": "Petrucci"
+ },
+ "away": {
+  "label": "Conero Razorbacks",
+  "players": [
+   {
+    "name": "Esposito",
+    "pts": 19,
+    "played": true
+   },
+   {
+    "name": "Conte",
+    "pts": 17,
+    "played": true
+   },
+   {
+    "name": "Campanella",
+    "pts": 18,
+    "played": true
+   },
+   {
+    "name": "Miccini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Franchini",
+    "pts": 15,
+    "played": true
+   },
+   {
+    "name": "Giacchetti",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Ponzella",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Filippetti",
+    "pts": 4,
+    "played": true
+   }
+  ],
+  "coach": "Cingolani"
+ },
+ "quarters": [
+  [
+   9,
+   25
+  ],
+  [
+   18,
+   21
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   20,
+   25
+  ]
+ ]
+}
