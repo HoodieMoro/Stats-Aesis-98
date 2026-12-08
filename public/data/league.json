@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-07T23:40:15.430Z",
+ "updatedAt": "2026-12-08T07:39:41.093Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -166,7 +166,7 @@
    "pa": 452,
    "points": 14,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "055995",
@@ -178,7 +178,7 @@
    "pa": 472,
    "points": 12,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "052284",
@@ -190,7 +190,7 @@
    "pa": 536,
    "points": 10,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "000568",
@@ -214,7 +214,7 @@
    "pa": 439,
    "points": 8,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "030272",
@@ -226,35 +226,11 @@
    "pa": 523,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
-  },
-  {
-   "team": "042467",
-   "pos": 8,
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "pf": 480,
-   "pa": 514,
-   "points": 6,
-   "penalty": 0,
-   "provisional": 1
-  },
-  {
-   "team": "006291",
-   "pos": 9,
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "pf": 467,
-   "pa": 491,
-   "points": 6,
-   "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "054458",
-   "pos": 10,
+   "pos": 8,
    "played": 8,
    "won": 3,
    "lost": 5,
@@ -262,7 +238,31 @@
    "pa": 512,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
+  },
+  {
+   "team": "042467",
+   "pos": 9,
+   "played": 8,
+   "won": 3,
+   "lost": 5,
+   "pf": 480,
+   "pa": 514,
+   "points": 6,
+   "penalty": 0,
+   "provisional": 0
+  },
+  {
+   "team": "006291",
+   "pos": 10,
+   "played": 8,
+   "won": 3,
+   "lost": 5,
+   "pf": 467,
+   "pa": 491,
+   "points": 6,
+   "penalty": 0,
+   "provisional": 0
   },
   {
    "team": "001423",
@@ -274,7 +274,7 @@
    "pa": 577,
    "points": 4,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "051572",
@@ -286,7 +286,7 @@
    "pa": 642,
    "points": 0,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   }
  ],
  "standingsOfficial": [
@@ -304,28 +304,39 @@
   {
    "team": "056402",
    "pos": 2,
-   "played": 7,
-   "won": 6,
+   "played": 8,
+   "won": 7,
    "lost": 1,
-   "pf": 478,
-   "pa": 388,
-   "points": 12,
+   "pf": 567,
+   "pa": 452,
+   "points": 14,
    "penalty": 0
   },
   {
    "team": "055995",
    "pos": 3,
-   "played": 7,
-   "won": 5,
+   "played": 8,
+   "won": 6,
    "lost": 2,
-   "pf": 508,
-   "pa": 415,
+   "pf": 578,
+   "pa": 472,
+   "points": 12,
+   "penalty": 0
+  },
+  {
+   "team": "052284",
+   "pos": 4,
+   "played": 8,
+   "won": 5,
+   "lost": 3,
+   "pf": 550,
+   "pa": 536,
    "points": 10,
    "penalty": 0
   },
   {
    "team": "000568",
-   "pos": 4,
+   "pos": 5,
    "played": 8,
    "won": 4,
    "lost": 4,
@@ -336,89 +347,78 @@
   },
   {
    "team": "001433",
-   "pos": 5,
-   "played": 7,
-   "won": 4,
-   "lost": 3,
-   "pf": 400,
-   "pa": 380,
-   "points": 8,
-   "penalty": 0
-  },
-  {
-   "team": "052284",
    "pos": 6,
-   "played": 7,
+   "played": 8,
    "won": 4,
-   "lost": 3,
-   "pf": 457,
-   "pa": 473,
+   "lost": 4,
+   "pf": 453,
+   "pa": 439,
    "points": 8,
    "penalty": 0
   },
   {
    "team": "030272",
    "pos": 7,
-   "played": 7,
+   "played": 8,
    "won": 3,
-   "lost": 4,
-   "pf": 449,
-   "pa": 453,
+   "lost": 5,
+   "pf": 506,
+   "pa": 523,
+   "points": 6,
+   "penalty": 0
+  },
+  {
+   "team": "054458",
+   "pos": 8,
+   "played": 8,
+   "won": 3,
+   "lost": 5,
+   "pf": 498,
+   "pa": 512,
    "points": 6,
    "penalty": 0
   },
   {
    "team": "042467",
-   "pos": 8,
-   "played": 7,
+   "pos": 9,
+   "played": 8,
    "won": 3,
-   "lost": 4,
-   "pf": 426,
-   "pa": 458,
+   "lost": 5,
+   "pf": 480,
+   "pa": 514,
    "points": 6,
    "penalty": 0
   },
   {
    "team": "006291",
-   "pos": 9,
-   "played": 7,
-   "won": 2,
-   "lost": 5,
-   "pf": 408,
-   "pa": 438,
-   "points": 4,
-   "penalty": 0
-  },
-  {
-   "team": "054458",
    "pos": 10,
-   "played": 7,
-   "won": 2,
+   "played": 8,
+   "won": 3,
    "lost": 5,
-   "pf": 442,
-   "pa": 458,
-   "points": 4,
+   "pf": 467,
+   "pa": 491,
+   "points": 6,
    "penalty": 0
   },
   {
    "team": "001423",
    "pos": 11,
-   "played": 7,
+   "played": 8,
    "won": 2,
-   "lost": 5,
-   "pf": 388,
-   "pa": 484,
+   "lost": 6,
+   "pf": 451,
+   "pa": 577,
    "points": 4,
    "penalty": 0
   },
   {
    "team": "051572",
    "pos": 12,
-   "played": 7,
+   "played": 8,
    "won": 0,
-   "lost": 7,
-   "pf": 352,
-   "pa": 553,
+   "lost": 8,
+   "pf": 416,
+   "pa": 642,
    "points": 0,
    "penalty": 0
   }
@@ -7753,7 +7753,7 @@
    "homePts": 64,
    "awayPts": 89,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "PALESTRA MAZZINI",
     "address": "Via Fabbri Zona Borgo",
@@ -7901,7 +7901,7 @@
    "homePts": 93,
    "awayPts": 63,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra MICS",
     "address": "via Venezia - Moie",
@@ -8074,7 +8074,7 @@
    "homePts": 70,
    "awayPts": 57,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palasport Matelica",
     "address": "Borgo Nazario Sauro",
@@ -8227,7 +8227,7 @@
    "homePts": 54,
    "awayPts": 56,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra \"P.Novelli\"",
     "address": "Via Del Prato 11",
@@ -8400,7 +8400,7 @@
    "homePts": 59,
    "awayPts": 53,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra G. Falcone",
     "address": "Via Flavia",
@@ -8577,7 +8577,7 @@
    },
    "referees": [
     "Giovanni Andrea Molinaro",
-    "Riccardo Gaoni"
+    "Italo Adinolfi"
    ],
    "source": "fip-api"
   },
@@ -8648,7 +8648,7 @@
     "province": "AN"
    },
    "referees": [
-    "Alessandro Di Lello",
+    "Francesco Campanelli",
     "Lorenzo Cotellessa"
    ],
    "source": "fip-api"
@@ -8664,14 +8664,16 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra 'G.Ferraris'",
     "address": "Via Speri",
     "city": "Falconara Marittima",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Valentino Prioretti"
+   ],
    "source": "fip-api"
   },
   {
@@ -8702,21 +8704,23 @@
    "id": "1172",
    "round": 10,
    "leg": 1,
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "time": "21:30",
    "home": "042467",
    "away": "056402",
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra \"P.Novelli\"",
     "address": "Via Del Prato 11",
     "city": "Jesi",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Giovanni Andrea Molinaro"
+   ],
    "source": "fip-api"
   },
   {
