@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-11T08:08:47.979Z",
+ "updatedAt": "2026-12-11T23:45:40.183Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -159,50 +159,50 @@
   {
    "team": "056402",
    "pos": 2,
-   "played": 8,
-   "won": 7,
+   "played": 9,
+   "won": 8,
    "lost": 1,
-   "pf": 567,
-   "pa": 452,
-   "points": 14,
+   "pf": 641,
+   "pa": 497,
+   "points": 16,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "055995",
    "pos": 3,
-   "played": 8,
+   "played": 9,
    "won": 6,
-   "lost": 2,
-   "pf": 578,
-   "pa": 472,
+   "lost": 3,
+   "pf": 623,
+   "pa": 546,
    "points": 12,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "052284",
    "pos": 4,
-   "played": 8,
-   "won": 5,
+   "played": 9,
+   "won": 6,
    "lost": 3,
-   "pf": 550,
-   "pa": 536,
-   "points": 10,
+   "pf": 604,
+   "pa": 585,
+   "points": 12,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "000568",
    "pos": 5,
-   "played": 8,
+   "played": 9,
    "won": 4,
-   "lost": 4,
-   "pf": 479,
-   "pa": 438,
+   "lost": 5,
+   "pf": 528,
+   "pa": 492,
    "points": 8,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "001433",
@@ -217,25 +217,25 @@
    "provisional": 0
   },
   {
-   "team": "030272",
+   "team": "054458",
    "pos": 7,
+   "played": 9,
+   "won": 4,
+   "lost": 5,
+   "pf": 551,
+   "pa": 554,
+   "points": 8,
+   "penalty": 0,
+   "provisional": 1
+  },
+  {
+   "team": "030272",
+   "pos": 8,
    "played": 8,
    "won": 3,
    "lost": 5,
    "pf": 506,
    "pa": 523,
-   "points": 6,
-   "penalty": 0,
-   "provisional": 0
-  },
-  {
-   "team": "054458",
-   "pos": 8,
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "pf": 498,
-   "pa": 512,
    "points": 6,
    "penalty": 0,
    "provisional": 0
@@ -255,14 +255,14 @@
   {
    "team": "006291",
    "pos": 10,
-   "played": 8,
+   "played": 9,
    "won": 3,
-   "lost": 5,
-   "pf": 467,
-   "pa": 491,
+   "lost": 6,
+   "pf": 509,
+   "pa": 544,
    "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "001423",
@@ -8565,9 +8565,9 @@
    "time": "20:30",
    "home": "052284",
    "away": "000568",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 54,
+   "awayPts": 49,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra MICS",
@@ -8578,7 +8578,156 @@
    "referees": [
     "Giovanni Andrea Molinaro"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/unione-basket-2010-jesi-montevalle-academy-9-andata-divisione-regionale-2-girone-b/42308",
+    "quarters": [
+     [
+      20,
+      11
+     ],
+     [
+      13,
+      16
+     ],
+     [
+      12,
+      14
+     ],
+     [
+      9,
+      8
+     ]
+    ],
+    "home": [
+     {
+      "name": "Geganti",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Santoni",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Duca",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Marchini",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Feo",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Pieralisi",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Cioccolanti",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Brugnoni",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Sbarbati",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Palmucci",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Palumbo",
+      "pts": 19,
+      "played": true
+     },
+     {
+      "name": "Costarelli",
+      "pts": null,
+      "played": false
+     }
+    ],
+    "away": [
+     {
+      "name": "Mosca",
+      "pts": 16,
+      "played": true
+     },
+     {
+      "name": "Ferri",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Guidi",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Paolinelli",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Carbonaro",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Gigli",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Carbonari",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Di Campli",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Burzacchini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Vallesi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Crinelli",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Catani",
+      "pts": 3,
+      "played": true
+     }
+    ],
+    "homeCoach": "Pepa",
+    "awayCoach": null,
+    "check": "ok"
+   }
   },
   {
    "id": "1166",
@@ -8588,9 +8737,9 @@
    "time": "20:45",
    "home": "054458",
    "away": "006291",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 53,
+   "awayPts": 42,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Pallone Geodetico",
@@ -8602,7 +8751,8 @@
     "Luca Farinelli",
     "Riccardo Galassi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1165",
@@ -8612,9 +8762,9 @@
    "time": "21:30",
    "home": "056402",
    "away": "055995",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 74,
+   "awayPts": 45,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palascherma",
@@ -8626,7 +8776,8 @@
     "Tommaso Caporalini",
     "Mattia Sisi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1163",
@@ -8650,7 +8801,8 @@
     "Francesco Campanelli",
     "Lorenzo Cotellessa"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1164",
@@ -8674,7 +8826,8 @@
     "Alessandro Di Lello",
     "Valentino Prioretti"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1167",
@@ -8698,7 +8851,8 @@
     "Tommaso Caporalini",
     "Riccardo Galassi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1172",

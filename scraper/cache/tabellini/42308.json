@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Unione Basket 2010",
+  "players": [
+   {
+    "name": "Geganti",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Santoni",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Duca",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Marchini",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Feo",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Pieralisi",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Cioccolanti",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Brugnoni",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Sbarbati",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Palmucci",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Palumbo",
+    "pts": 19,
+    "played": true
+   },
+   {
+    "name": "Costarelli",
+    "pts": null,
+    "played": false
+   }
+  ],
+  "coach": "Pepa"
+ },
+ "away": {
+  "label": "Montevalle Academy",
+  "players": [
+   {
+    "name": "Mosca",
+    "pts": 16,
+    "played": true
+   },
+   {
+    "name": "Ferri",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Guidi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Paolinelli",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Carbonaro",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Gigli",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Carbonari",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Di Campli",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Burzacchini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Vallesi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Crinelli",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Catani",
+    "pts": 3,
+    "played": true
+   }
+  ],
+  "coach": null
+ },
+ "quarters": [
+  [
+   20,
+   11
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   9,
+   8
+  ]
+ ]
+}
