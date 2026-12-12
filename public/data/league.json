@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-12T07:55:33.249Z",
+ "updatedAt": "2026-12-12T23:44:25.683Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -147,14 +147,14 @@
   {
    "team": "000334",
    "pos": 1,
-   "played": 8,
-   "won": 8,
+   "played": 9,
+   "won": 9,
    "lost": 0,
-   "pf": 617,
-   "pa": 466,
-   "points": 16,
+   "pf": 692,
+   "pa": 513,
+   "points": 18,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "056402",
@@ -243,14 +243,14 @@
   {
    "team": "042467",
    "pos": 9,
-   "played": 8,
+   "played": 9,
    "won": 3,
-   "lost": 5,
-   "pf": 480,
-   "pa": 514,
+   "lost": 6,
+   "pf": 527,
+   "pa": 589,
    "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "006291",
@@ -8753,7 +8753,6 @@
     "Riccardo Galassi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/project-basket-osimo-pietralacroce-73-ancona-9-andata-divisione-regionale-2-girone-b/42307",
     "quarters": [
@@ -8901,7 +8900,8 @@
     "homeCoach": "Mosca",
     "awayCoach": "Luconi",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1165",
@@ -8926,7 +8926,6 @@
     "Mattia Sisi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/conero-razorbacks-gladiatores-matelica-9-andata-divisione-regionale-2-girone-b/42306",
     "quarters": [
@@ -9064,7 +9063,8 @@
     "homeCoach": "Cingolani",
     "awayCoach": "Porcarelli R",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1163",
@@ -9074,9 +9074,9 @@
    "time": "19:00",
    "home": "000334",
    "away": "042467",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 75,
+   "awayPts": 47,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra Pietralacroce",
