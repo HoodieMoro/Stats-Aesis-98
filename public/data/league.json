@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-11T23:45:40.183Z",
+ "updatedAt": "2026-12-12T07:55:33.249Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -8576,10 +8576,10 @@
     "province": "AN"
    },
    "referees": [
-    "Giovanni Andrea Molinaro"
+    "Giovanni Andrea Molinaro",
+    "Mauro Renga"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/unione-basket-2010-jesi-montevalle-academy-9-andata-divisione-regionale-2-girone-b/42308",
     "quarters": [
@@ -8727,7 +8727,8 @@
     "homeCoach": "Pepa",
     "awayCoach": null,
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1166",
@@ -8752,7 +8753,155 @@
     "Riccardo Galassi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/project-basket-osimo-pietralacroce-73-ancona-9-andata-divisione-regionale-2-girone-b/42307",
+    "quarters": [
+     [
+      11,
+      15
+     ],
+     [
+      12,
+      11
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      19,
+      7
+     ]
+    ],
+    "home": [
+     {
+      "name": "Pettinari",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Biordi",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Vescovo",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Tortù",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Martella",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Strappato",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Carletti D.",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Gradara",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Carletti A.",
+      "pts": 11,
+      "played": true
+     },
+     {
+      "name": "Nardini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Carletti A.",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Casagrande",
+      "pts": 4,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Papini",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Ansevini L.",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Giannandrea",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Giuliodori",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Granato",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Corvaro",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Marcellini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Ratti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Osimani",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Bellesi",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Ciattaglia",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Bigioni",
+      "pts": 2,
+      "played": true
+     }
+    ],
+    "homeCoach": "Mosca",
+    "awayCoach": "Luconi",
+    "check": "ok"
+   }
   },
   {
    "id": "1165",
@@ -8777,7 +8926,145 @@
     "Mattia Sisi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/conero-razorbacks-gladiatores-matelica-9-andata-divisione-regionale-2-girone-b/42306",
+    "quarters": [
+     [
+      14,
+      17
+     ],
+     [
+      19,
+      8
+     ],
+     [
+      16,
+      13
+     ],
+     [
+      25,
+      7
+     ]
+    ],
+    "home": [
+     {
+      "name": "Esposito",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Conte",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Campanella",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Bartocci",
+      "pts": 11,
+      "played": true
+     },
+     {
+      "name": "Trovamala",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Giacchetti",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Ponzella",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Filippetti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Franchini",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Chiaraluce",
+      "pts": 5,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Porcarelli D.",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Boni",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Brugnola",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Offor",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Cingolani",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Sacco",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Picchietti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Zamparini",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Fenucci",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Orsini",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Gentilucci",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Piermartiri",
+      "pts": null,
+      "played": false
+     }
+    ],
+    "homeCoach": "Cingolani",
+    "awayCoach": "Porcarelli R",
+    "check": "ok"
+   }
   },
   {
    "id": "1163",
@@ -8873,7 +9160,7 @@
     "province": "AN"
    },
    "referees": [
-    "Daniele Guercio",
+    "Erika Filippetti",
     "Giovanni Andrea Molinaro"
    ],
    "source": "fip-api"
@@ -8918,6 +9205,7 @@
     "province": "AN"
    },
    "referees": [
+    "Davide Sampaolesi",
     "Mattia Sisi"
    ],
    "source": "fip-api"
@@ -8933,14 +9221,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra Scuole Elementari",
     "address": "Via Rossini 137",
     "city": "Castelfidardo",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Jacopo Principi",
+    "Matteo Accardi"
+   ],
    "source": "fip-api"
   },
   {

@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Project Basket Osimo",
+  "players": [
+   {
+    "name": "Pettinari",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Biordi",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Vescovo",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Tortù",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Martella",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Strappato",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Carletti D.",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Gradara",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Carletti A.",
+    "pts": 11,
+    "played": true
+   },
+   {
+    "name": "Nardini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Carletti A.",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Casagrande",
+    "pts": 4,
+    "played": true
+   }
+  ],
+  "coach": "Mosca"
+ },
+ "away": {
+  "label": "P73 Ancona",
+  "players": [
+   {
+    "name": "Papini",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Ansevini L.",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Giannandrea",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Giuliodori",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Granato",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Corvaro",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Marcellini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ratti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Osimani",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Bellesi",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Ciattaglia",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Bigioni",
+    "pts": 2,
+    "played": true
+   }
+  ],
+  "coach": "Luconi"
+ },
+ "quarters": [
+  [
+   11,
+   15
+  ],
+  [
+   12,
+   11
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   19,
+   7
+  ]
+ ]
+}
