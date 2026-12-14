@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-13T08:18:18.304Z",
+ "updatedAt": "2026-12-14T10:15:52.049Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -9089,7 +9089,145 @@
     "Lorenzo Cotellessa"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/adriatico-ancona-aesis-98-jesi-9-andata-divisione-regionale-2-girone-b/42309",
+    "quarters": [
+     [
+      18,
+      8
+     ],
+     [
+      24,
+      10
+     ],
+     [
+      16,
+      7
+     ],
+     [
+      17,
+      22
+     ]
+    ],
+    "home": [
+     {
+      "name": "Lambiase",
+      "pts": 9,
+      "played": true
+     },
+     {
+      "name": "Carboni F.",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Ferretti",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Carboni T.",
+      "pts": 18,
+      "played": true
+     },
+     {
+      "name": "Ciarrocchi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Gasparrini F.",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Di Felice",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Scabini",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Osimani",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Naspi",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Tamburini",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Bedetti",
+      "pts": 2,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Sami Slama",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Lardinelli",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Ogiemwonyi",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Cardinali",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Sebastianelli",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Montanari",
+      "pts": 7,
+      "played": true
+     },
+     {
+      "name": "Moretti",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Brutti",
+      "pts": 4,
+      "played": true
+     },
+     {
+      "name": "Mazzufferi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Stronati",
+      "pts": 10,
+      "played": true
+     }
+    ],
+    "homeCoach": "Gasparrini M",
+    "awayCoach": "Mosca",
+    "check": "ok"
+   }
   },
   {
    "id": "1164",
@@ -9111,7 +9249,7 @@
    },
    "referees": [
     "Alessandro Di Lello",
-    "Valentino Prioretti"
+    "Andrea Righi"
    ],
    "source": "fip-api",
    "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
@@ -9176,14 +9314,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "PALESTRA MAZZINI",
     "address": "Via Fabbri Zona Borgo",
     "city": "Fabriano",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Matteo Paglialunga",
+    "Riccardo Gaoni"
+   ],
    "source": "fip-api"
   },
   {
@@ -9290,14 +9431,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palestra Scuole Elementari",
     "address": "Via Rossini 137",
     "city": "Castelfidardo",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Luca Farinelli",
+    "Riccardo Galassi"
+   ],
    "source": "fip-api"
   },
   {
@@ -9311,14 +9455,16 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palascherma",
     "address": "Via Monte Pelago 10",
     "city": "Ancona",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Niccolo' Flocco"
+   ],
    "source": "fip-api"
   },
   {
@@ -9332,14 +9478,16 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palasport Comunale",
     "address": "L.go Donatori Del Sangue",
     "city": "Chiaravalle",
     "province": "AN"
    },
-   "referees": [],
+   "referees": [
+    "Marco Angeloni"
+   ],
    "source": "fip-api"
   },
   {

@@ -1,0 +1,142 @@
+{
+ "home": {
+  "label": "Adriatico Ancona",
+  "players": [
+   {
+    "name": "Lambiase",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Carboni F.",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Ferretti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Carboni T.",
+    "pts": 18,
+    "played": true
+   },
+   {
+    "name": "Ciarrocchi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Gasparrini F.",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Di Felice",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Scabini",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Osimani",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Naspi",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Tamburini",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Bedetti",
+    "pts": 2,
+    "played": true
+   }
+  ],
+  "coach": "Gasparrini M"
+ },
+ "away": {
+  "label": "Aesis Jesi",
+  "players": [
+   {
+    "name": "Sami Slama",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Lardinelli",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Ogiemwonyi",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Cardinali",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Sebastianelli",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Montanari",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Moretti",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Brutti",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Mazzufferi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Stronati",
+    "pts": 10,
+    "played": true
+   }
+  ],
+  "coach": "Mosca"
+ },
+ "quarters": [
+  [
+   18,
+   8
+  ],
+  [
+   24,
+   10
+  ],
+  [
+   16,
+   7
+  ],
+  [
+   17,
+   22
+  ]
+ ]
+}
