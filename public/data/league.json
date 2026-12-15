@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-14T10:15:52.049Z",
+ "updatedAt": "2026-12-15T01:55:28.604Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -193,8 +193,20 @@
    "provisional": 1
   },
   {
-   "team": "000568",
+   "team": "001433",
    "pos": 5,
+   "played": 9,
+   "won": 5,
+   "lost": 4,
+   "pf": 511,
+   "pa": 492,
+   "points": 10,
+   "penalty": 0,
+   "provisional": 1
+  },
+  {
+   "team": "000568",
+   "pos": 6,
    "played": 9,
    "won": 4,
    "lost": 5,
@@ -203,18 +215,6 @@
    "points": 8,
    "penalty": 0,
    "provisional": 1
-  },
-  {
-   "team": "001433",
-   "pos": 6,
-   "played": 8,
-   "won": 4,
-   "lost": 4,
-   "pf": 453,
-   "pa": 439,
-   "points": 8,
-   "penalty": 0,
-   "provisional": 0
   },
   {
    "team": "054458",
@@ -267,14 +267,14 @@
   {
    "team": "001423",
    "pos": 11,
-   "played": 8,
+   "played": 9,
    "won": 2,
-   "lost": 6,
-   "pf": 451,
-   "pa": 577,
+   "lost": 7,
+   "pf": 504,
+   "pa": 635,
    "points": 4,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "051572",
@@ -9089,7 +9089,6 @@
     "Lorenzo Cotellessa"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/adriatico-ancona-aesis-98-jesi-9-andata-divisione-regionale-2-girone-b/42309",
     "quarters": [
@@ -9227,7 +9226,8 @@
     "homeCoach": "Gasparrini M",
     "awayCoach": "Mosca",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1164",
@@ -9237,9 +9237,9 @@
    "time": "21:30",
    "home": "001423",
    "away": "001433",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 53,
+   "awayPts": 58,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra 'G.Ferraris'",
