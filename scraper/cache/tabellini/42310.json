@@ -1,0 +1,147 @@
+{
+ "home": {
+  "label": "Falconara Basket",
+  "players": [
+   {
+    "name": "Gambelli",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Giampieri T.",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Cardinali G.",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Ciaffi",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Cardinali M.",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Latini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Spaccesi",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Dottori",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "D'Archivio",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Moretti",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Martino",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Giampieri L.",
+    "pts": 6,
+    "played": true
+   }
+  ],
+  "coach": null
+ },
+ "away": {
+  "label": "Vis Castelfidardo",
+  "players": [
+   {
+    "name": "Giantomasi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Attili",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Gobbetti",
+    "pts": 11,
+    "played": true
+   },
+   {
+    "name": "Monaci",
+    "pts": 12,
+    "played": true
+   },
+   {
+    "name": "Venturini",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Schiavoni",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Francioni",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Borsella",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Bravi",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Di Palma",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Massaccesi",
+    "pts": 4,
+    "played": true
+   }
+  ],
+  "coach": "Magrini"
+ },
+ "quarters": [
+  [
+   12,
+   23
+  ],
+  [
+   14,
+   12
+  ],
+  [
+   12,
+   7
+  ],
+  [
+   15,
+   16
+  ]
+ ]
+}

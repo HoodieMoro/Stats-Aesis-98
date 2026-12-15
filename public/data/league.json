@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-15T01:55:28.604Z",
+ "updatedAt": "2026-12-15T16:15:56.852Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -154,7 +154,7 @@
    "pa": 513,
    "points": 18,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "056402",
@@ -166,7 +166,7 @@
    "pa": 497,
    "points": 16,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "055995",
@@ -178,7 +178,7 @@
    "pa": 546,
    "points": 12,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "052284",
@@ -190,7 +190,7 @@
    "pa": 585,
    "points": 12,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "001433",
@@ -214,7 +214,7 @@
    "pa": 492,
    "points": 8,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "054458",
@@ -226,11 +226,23 @@
    "pa": 554,
    "points": 8,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
+  },
+  {
+   "team": "042467",
+   "pos": 8,
+   "played": 9,
+   "won": 3,
+   "lost": 6,
+   "pf": 527,
+   "pa": 589,
+   "points": 6,
+   "penalty": 0,
+   "provisional": 0
   },
   {
    "team": "030272",
-   "pos": 8,
+   "pos": 9,
    "played": 8,
    "won": 3,
    "lost": 5,
@@ -239,18 +251,6 @@
    "points": 6,
    "penalty": 0,
    "provisional": 0
-  },
-  {
-   "team": "042467",
-   "pos": 9,
-   "played": 9,
-   "won": 3,
-   "lost": 6,
-   "pf": 527,
-   "pa": 589,
-   "points": 6,
-   "penalty": 0,
-   "provisional": 1
   },
   {
    "team": "006291",
@@ -262,7 +262,7 @@
    "pa": 544,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "001423",
@@ -293,55 +293,55 @@
   {
    "team": "000334",
    "pos": 1,
-   "played": 8,
-   "won": 8,
+   "played": 9,
+   "won": 9,
    "lost": 0,
-   "pf": 617,
-   "pa": 466,
-   "points": 16,
+   "pf": 692,
+   "pa": 513,
+   "points": 18,
    "penalty": 0
   },
   {
    "team": "056402",
    "pos": 2,
-   "played": 8,
-   "won": 7,
+   "played": 9,
+   "won": 8,
    "lost": 1,
-   "pf": 567,
-   "pa": 452,
-   "points": 14,
+   "pf": 641,
+   "pa": 497,
+   "points": 16,
    "penalty": 0
   },
   {
    "team": "055995",
    "pos": 3,
-   "played": 8,
+   "played": 9,
    "won": 6,
-   "lost": 2,
-   "pf": 578,
-   "pa": 472,
+   "lost": 3,
+   "pf": 623,
+   "pa": 546,
    "points": 12,
    "penalty": 0
   },
   {
    "team": "052284",
    "pos": 4,
-   "played": 8,
-   "won": 5,
+   "played": 9,
+   "won": 6,
    "lost": 3,
-   "pf": 550,
-   "pa": 536,
-   "points": 10,
+   "pf": 604,
+   "pa": 585,
+   "points": 12,
    "penalty": 0
   },
   {
    "team": "000568",
    "pos": 5,
-   "played": 8,
+   "played": 9,
    "won": 4,
-   "lost": 4,
-   "pf": 479,
-   "pa": 438,
+   "lost": 5,
+   "pf": 528,
+   "pa": 492,
    "points": 8,
    "penalty": 0
   },
@@ -357,8 +357,30 @@
    "penalty": 0
   },
   {
-   "team": "030272",
+   "team": "054458",
    "pos": 7,
+   "played": 9,
+   "won": 4,
+   "lost": 5,
+   "pf": 551,
+   "pa": 554,
+   "points": 8,
+   "penalty": 0
+  },
+  {
+   "team": "042467",
+   "pos": 8,
+   "played": 9,
+   "won": 3,
+   "lost": 6,
+   "pf": 527,
+   "pa": 589,
+   "points": 6,
+   "penalty": 0
+  },
+  {
+   "team": "030272",
+   "pos": 9,
    "played": 8,
    "won": 3,
    "lost": 5,
@@ -368,35 +390,13 @@
    "penalty": 0
   },
   {
-   "team": "054458",
-   "pos": 8,
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "pf": 498,
-   "pa": 512,
-   "points": 6,
-   "penalty": 0
-  },
-  {
-   "team": "042467",
-   "pos": 9,
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "pf": 480,
-   "pa": 514,
-   "points": 6,
-   "penalty": 0
-  },
-  {
    "team": "006291",
    "pos": 10,
-   "played": 8,
+   "played": 9,
    "won": 3,
-   "lost": 5,
-   "pf": 467,
-   "pa": 491,
+   "lost": 6,
+   "pf": 509,
+   "pa": 544,
    "points": 6,
    "penalty": 0
   },
@@ -8568,7 +8568,7 @@
    "homePts": 54,
    "awayPts": 49,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra MICS",
     "address": "via Venezia - Moie",
@@ -8741,7 +8741,7 @@
    "homePts": 53,
    "awayPts": 42,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Pallone Geodetico",
     "address": "P.zza Bellini",
@@ -8914,7 +8914,7 @@
    "homePts": 74,
    "awayPts": 45,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palascherma",
     "address": "Via Monte Pelago 10",
@@ -9077,7 +9077,7 @@
    "homePts": 75,
    "awayPts": 47,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra Pietralacroce",
     "address": "Via F.lli Zuccari",
@@ -9252,7 +9252,150 @@
     "Andrea Righi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
+   "boxscore": {
+    "url": "https://www.basketmarche.it/tabellino-campionato-basket/falconara-basket-vis-castelfidardo-9-andata-divisione-regionale-2-girone-b/42310",
+    "quarters": [
+     [
+      12,
+      23
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      15,
+      16
+     ]
+    ],
+    "home": [
+     {
+      "name": "Gambelli",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Giampieri T.",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Cardinali G.",
+      "pts": 6,
+      "played": true
+     },
+     {
+      "name": "Ciaffi",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Cardinali M.",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Latini",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Spaccesi",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "Dottori",
+      "pts": 2,
+      "played": true
+     },
+     {
+      "name": "D'Archivio",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Moretti",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Martino",
+      "pts": 10,
+      "played": true
+     },
+     {
+      "name": "Giampieri L.",
+      "pts": 6,
+      "played": true
+     }
+    ],
+    "away": [
+     {
+      "name": "Giantomasi",
+      "pts": 3,
+      "played": true
+     },
+     {
+      "name": "Attili",
+      "pts": 5,
+      "played": true
+     },
+     {
+      "name": "Gobbetti",
+      "pts": 11,
+      "played": true
+     },
+     {
+      "name": "Monaci",
+      "pts": 12,
+      "played": true
+     },
+     {
+      "name": "Venturini",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Schiavoni",
+      "pts": 8,
+      "played": true
+     },
+     {
+      "name": "Francioni",
+      "pts": 14,
+      "played": true
+     },
+     {
+      "name": "Borsella",
+      "pts": 0,
+      "played": true
+     },
+     {
+      "name": "Bravi",
+      "pts": null,
+      "played": false
+     },
+     {
+      "name": "Di Palma",
+      "pts": 1,
+      "played": true
+     },
+     {
+      "name": "Massaccesi",
+      "pts": 4,
+      "played": true
+     }
+    ],
+    "homeCoach": null,
+    "awayCoach": "Magrini",
+    "check": "ok"
+   }
   },
   {
    "id": "1167",
@@ -9362,17 +9505,14 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "designata",
+   "status": "calendario",
    "venue": {
     "name": "Palestra Scuole Elementari",
     "address": "Via Rossini 137",
     "city": "Castelfidardo",
     "province": "AN"
    },
-   "referees": [
-    "Jacopo Principi",
-    "Matteo Accardi"
-   ],
+   "referees": [],
    "source": "fip-api"
   },
   {
@@ -9386,14 +9526,17 @@
    "homePts": null,
    "awayPts": null,
    "played": false,
-   "status": "calendario",
+   "status": "designata",
    "venue": {
     "name": "Palasport Matelica",
     "address": "Borgo Nazario Sauro",
     "city": "Matelica",
     "province": "MC"
    },
-   "referees": [],
+   "referees": [
+    "Gianluigi Bianconi",
+    "Asia Mancini"
+   ],
    "source": "fip-api"
   },
   {
@@ -9463,7 +9606,8 @@
     "province": "AN"
    },
    "referees": [
-    "Niccolo' Flocco"
+    "Niccolo' Flocco",
+    "Erika Filippetti"
    ],
    "source": "fip-api"
   },
