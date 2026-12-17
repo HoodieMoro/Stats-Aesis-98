@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-16T17:18:26.374Z",
+ "updatedAt": "2026-12-17T02:51:40.884Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -159,14 +159,14 @@
   {
    "team": "056402",
    "pos": 2,
-   "played": 9,
-   "won": 8,
+   "played": 10,
+   "won": 9,
    "lost": 1,
-   "pf": 641,
-   "pa": 497,
-   "points": 16,
+   "pf": 716,
+   "pa": 567,
+   "points": 18,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "055995",
@@ -229,28 +229,28 @@
    "provisional": 0
   },
   {
-   "team": "042467",
+   "team": "030272",
    "pos": 8,
    "played": 9,
-   "won": 3,
-   "lost": 6,
-   "pf": 527,
-   "pa": 589,
-   "points": 6,
+   "won": 4,
+   "lost": 5,
+   "pf": 584,
+   "pa": 570,
+   "points": 8,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
-   "team": "030272",
+   "team": "042467",
    "pos": 9,
-   "played": 8,
+   "played": 10,
    "won": 3,
-   "lost": 5,
-   "pf": 506,
-   "pa": 523,
+   "lost": 7,
+   "pf": 597,
+   "pa": 664,
    "points": 6,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   },
   {
    "team": "006291",
@@ -279,14 +279,14 @@
   {
    "team": "051572",
    "pos": 12,
-   "played": 8,
+   "played": 9,
    "won": 0,
-   "lost": 8,
-   "pf": 416,
-   "pa": 642,
+   "lost": 9,
+   "pf": 463,
+   "pa": 720,
    "points": 0,
    "penalty": 0,
-   "provisional": 0
+   "provisional": 1
   }
  ],
  "standingsOfficial": [
@@ -9405,9 +9405,9 @@
    "time": "21:30",
    "home": "030272",
    "away": "051572",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 78,
+   "awayPts": 47,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Pal.dello Sport PALASIGE Alessio Pergolesi",
@@ -9419,7 +9419,8 @@
     "Tommaso Caporalini",
     "Riccardo Galassi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1172",
@@ -9429,9 +9430,9 @@
    "time": "21:30",
    "home": "042467",
    "away": "056402",
-   "homePts": null,
-   "awayPts": null,
-   "played": false,
+   "homePts": 70,
+   "awayPts": 75,
+   "played": true,
    "status": "designata",
    "venue": {
     "name": "Palestra \"P.Novelli\"",
@@ -9443,7 +9444,8 @@
     "Erika Filippetti",
     "Giovanni Andrea Molinaro"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1171",
@@ -9467,7 +9469,8 @@
     "Asia Mancini",
     "Riccardo Gaoni"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1174",
@@ -9491,7 +9494,8 @@
     "Davide Sampaolesi",
     "Mattia Sisi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1169",
@@ -9515,7 +9519,8 @@
     "Samuele Mazzolini",
     "Tommaso Copparoni"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1170",
@@ -9538,7 +9543,8 @@
    "referees": [
     "Italo Adinolfi"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1173",
@@ -9562,7 +9568,8 @@
     "Tommaso Caporalini",
     "Alessandro Di Lello"
    ],
-   "source": "fip-api"
+   "source": "fip-api",
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1177",
