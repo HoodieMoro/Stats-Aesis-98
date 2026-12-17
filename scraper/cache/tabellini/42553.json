@@ -1,0 +1,137 @@
+{
+ "home": {
+  "label": "Aesis Jesi",
+  "players": [
+   {
+    "name": "Sami Slama",
+    "pts": 29,
+    "played": true
+   },
+   {
+    "name": "Morresi",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Mosca",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Lardinelli",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ogiemwonyi",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Cardinali",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ceccarelli",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Sebastianelli",
+    "pts": 13,
+    "played": true
+   },
+   {
+    "name": "Montanari",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Moretti",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Agusti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Mazzufferi",
+    "pts": 5,
+    "played": true
+   }
+  ],
+  "coach": "Mosca"
+ },
+ "away": {
+  "label": "Conero Razorbacks",
+  "players": [
+   {
+    "name": "Campanella",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Battagli",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Bartocci",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Trovamala",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Iurini",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Franchini",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Ponzella",
+    "pts": 21,
+    "played": true
+   },
+   {
+    "name": "Chiaraluce",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Filippetti",
+    "pts": 12,
+    "played": true
+   }
+  ],
+  "coach": "Cingolani"
+ },
+ "quarters": [
+  [
+   9,
+   21
+  ],
+  [
+   23,
+   18
+  ],
+  [
+   17,
+   17
+  ],
+  [
+   21,
+   19
+  ]
+ ]
+}

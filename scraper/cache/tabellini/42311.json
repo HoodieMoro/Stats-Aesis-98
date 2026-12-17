@@ -1,0 +1,137 @@
+{
+ "home": {
+  "label": "PB 1992 Polverigi Basket Blu",
+  "players": [
+   {
+    "name": "Maurelli",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Scuro",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Catena",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Mazzoni",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Frittella",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Scoccianti",
+    "pts": 5,
+    "played": true
+   },
+   {
+    "name": "Balzani",
+    "pts": 11,
+    "played": true
+   },
+   {
+    "name": "Rossi",
+    "pts": 28,
+    "played": true
+   },
+   {
+    "name": "Risaliti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Baldini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Papaveri",
+    "pts": 2,
+    "played": true
+   }
+  ],
+  "coach": "Bonventi"
+ },
+ "away": {
+  "label": "Basket School Fabriano",
+  "players": [
+   {
+    "name": "Gasparrini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Cesarini",
+    "pts": 7,
+    "played": true
+   },
+   {
+    "name": "Caldarigi",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Tammaro",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Pierotti",
+    "pts": 12,
+    "played": true
+   },
+   {
+    "name": "Mosciatti",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Patrociello",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Paoletti",
+    "pts": 13,
+    "played": true
+   },
+   {
+    "name": "Stefanelli",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Palazzi",
+    "pts": 0,
+    "played": true
+   }
+  ],
+  "coach": "Gentili"
+ },
+ "quarters": [
+  [
+   24,
+   15
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   24,
+   6
+  ]
+ ]
+}
