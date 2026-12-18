@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-18T01:48:57.887Z",
+ "updatedAt": "2026-12-18T12:52:45.845Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -166,7 +166,7 @@
    "pa": 567,
    "points": 18,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "055995",
@@ -250,7 +250,7 @@
    "pa": 664,
    "points": 6,
    "penalty": 0,
-   "provisional": 1
+   "provisional": 0
   },
   {
    "team": "006291",
@@ -304,12 +304,12 @@
   {
    "team": "056402",
    "pos": 2,
-   "played": 9,
-   "won": 8,
+   "played": 10,
+   "won": 9,
    "lost": 1,
-   "pf": 641,
-   "pa": 497,
-   "points": 16,
+   "pf": 716,
+   "pa": 567,
+   "points": 18,
    "penalty": 0
   },
   {
@@ -370,11 +370,11 @@
   {
    "team": "042467",
    "pos": 8,
-   "played": 9,
+   "played": 10,
    "won": 3,
-   "lost": 6,
-   "pf": 527,
-   "pa": 589,
+   "lost": 7,
+   "pf": 597,
+   "pa": 664,
    "points": 6,
    "penalty": 0
   },
@@ -9566,7 +9566,7 @@
    "homePts": 70,
    "awayPts": 75,
    "played": true,
-   "status": "designata",
+   "status": "omologata",
    "venue": {
     "name": "Palestra \"P.Novelli\"",
     "address": "Via Del Prato 11",
@@ -9804,7 +9804,8 @@
     "province": "MC"
    },
    "referees": [
-    "Italo Adinolfi"
+    "Italo Adinolfi",
+    "Riccardo Di Filippo"
    ],
    "source": "fip-api"
   },
