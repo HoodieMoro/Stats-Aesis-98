@@ -3,7 +3,7 @@
  "league": "Divisione Regionale 2 · Girone B",
  "region": "FIP Marche",
  "highlightTeam": "042467",
- "updatedAt": "2026-12-17T13:13:56.355Z",
+ "updatedAt": "2026-12-18T01:48:57.887Z",
  "sources": {
   "fip": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=MA&comitato_codice=RMA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85532",
   "calendarPdf": "https://marche.fip.it/wp-content/uploads/2026/10/CUn.30-DR2-081026_gir-B_calendario-26-27.pdf",
@@ -9420,7 +9420,6 @@
     "Riccardo Galassi"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/pb-1992-polverigi-camerata-basket-blu-basket-school-fabriano-9-andata-divisione-regionale-2-girone-b/42311",
     "quarters": [
@@ -9553,7 +9552,8 @@
     "homeCoach": "Bonventi",
     "awayCoach": "Gentili",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/9"
   },
   {
    "id": "1172",
@@ -9578,7 +9578,6 @@
     "Giovanni Andrea Molinaro"
    ],
    "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10",
    "boxscore": {
     "url": "https://www.basketmarche.it/tabellino-campionato-basket/aesis-98-jesi-conero-razorbacks-10-andata-divisione-regionale-2-girone-b/42553",
     "quarters": [
@@ -9711,7 +9710,8 @@
     "homeCoach": "Mosca",
     "awayCoach": "Cingolani",
     "check": "ok"
-   }
+   },
+   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
   },
   {
    "id": "1171",
@@ -9735,8 +9735,7 @@
     "Asia Mancini",
     "Riccardo Gaoni"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
+   "source": "fip-api"
   },
   {
    "id": "1174",
@@ -9760,8 +9759,7 @@
     "Davide Sampaolesi",
     "Mattia Sisi"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
+   "source": "fip-api"
   },
   {
    "id": "1169",
@@ -9785,8 +9783,7 @@
     "Samuele Mazzolini",
     "Tommaso Copparoni"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
+   "source": "fip-api"
   },
   {
    "id": "1170",
@@ -9809,8 +9806,7 @@
    "referees": [
     "Italo Adinolfi"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
+   "source": "fip-api"
   },
   {
    "id": "1173",
@@ -9834,8 +9830,7 @@
     "Tommaso Caporalini",
     "Alessandro Di Lello"
    ],
-   "source": "fip-api",
-   "newsUrl": "https://www.basketmarche.it/campionato-basket/divisione-regionale-2/girone-b/Andata/10"
+   "source": "fip-api"
   },
   {
    "id": "1177",
