@@ -1,0 +1,152 @@
+{
+ "home": {
+  "label": "Vis Castelfidardo",
+  "players": [
+   {
+    "name": "Giantomasi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Attili",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Gobbetti",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Monaci",
+    "pts": 14,
+    "played": true
+   },
+   {
+    "name": "Venturini",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Schiavoni",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Virgini",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Marrazzo",
+    "pts": null,
+    "played": false
+   },
+   {
+    "name": "Francioni",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Borsella",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Di Palma",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Massaccesi",
+    "pts": 3,
+    "played": true
+   }
+  ],
+  "coach": "Magrini"
+ },
+ "away": {
+  "label": "Adriatico Ancona",
+  "players": [
+   {
+    "name": "Carboni",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Vitali Fe.",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Ferretti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ripanti",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Ciarrocchi",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Cecconi",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Gasparrini F.",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Di Felice",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Scabini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Osimani",
+    "pts": 19,
+    "played": true
+   },
+   {
+    "name": "Gasparrini A.",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Naspi",
+    "pts": 19,
+    "played": true
+   }
+  ],
+  "coach": "Gasparrini M"
+ },
+ "quarters": [
+  [
+   19,
+   19
+  ],
+  [
+   5,
+   17
+  ],
+  [
+   16,
+   15
+  ],
+  [
+   17,
+   14
+  ]
+ ]
+}
