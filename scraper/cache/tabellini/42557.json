@@ -1,0 +1,142 @@
+{
+ "home": {
+  "label": "P73",
+  "players": [
+   {
+    "name": "Papini",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Ansevini L.",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Agostinelli",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Granato",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Corrado",
+    "pts": 31,
+    "played": true
+   },
+   {
+    "name": "Marcellini",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Ratti",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Bellesi",
+    "pts": 12,
+    "played": true
+   },
+   {
+    "name": "Petrolini",
+    "pts": 1,
+    "played": true
+   },
+   {
+    "name": "Ansevini",
+    "pts": 8,
+    "played": true
+   },
+   {
+    "name": "Bigioni",
+    "pts": 0,
+    "played": true
+   }
+  ],
+  "coach": "Luconi"
+ },
+ "away": {
+  "label": "PB 1992",
+  "players": [
+   {
+    "name": "Maurelli",
+    "pts": 10,
+    "played": true
+   },
+   {
+    "name": "Scuro",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Catena",
+    "pts": 9,
+    "played": true
+   },
+   {
+    "name": "Mazzoni",
+    "pts": 2,
+    "played": true
+   },
+   {
+    "name": "Frittella",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Scoccianti",
+    "pts": 13,
+    "played": true
+   },
+   {
+    "name": "Balcani",
+    "pts": 4,
+    "played": true
+   },
+   {
+    "name": "Rosi",
+    "pts": 6,
+    "played": true
+   },
+   {
+    "name": "Medici",
+    "pts": 0,
+    "played": true
+   },
+   {
+    "name": "Baldini",
+    "pts": 3,
+    "played": true
+   },
+   {
+    "name": "Papaveri",
+    "pts": 3,
+    "played": true
+   }
+  ],
+  "coach": "Bonventi"
+ },
+ "quarters": [
+  [
+   18,
+   8
+  ],
+  [
+   15,
+   15
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   16,
+   15
+  ]
+ ]
+}
